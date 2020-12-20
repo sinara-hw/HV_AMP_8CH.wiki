@@ -5,3 +5,4 @@ Features:
 - 1MHz BW
 - 50R output impedance, able to drive a few meters of cable
 
+![](https://user-images.githubusercontent.com/4325054/100915815-29dd9d00-34d5-11eb-8222-47b014d3a5ad.png)
