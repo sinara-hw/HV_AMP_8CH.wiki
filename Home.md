@@ -8,3 +8,4 @@ Features:
 - HV capacitors rapid discharge circuit
 
 ![](https://user-images.githubusercontent.com/4325054/102725949-ff844000-431a-11eb-810c-f5e7028f18c6.png)
+![](https://user-images.githubusercontent.com/4325054/104600605-81952980-5679-11eb-8cbf-4cfddaebf4e8.jpg)
